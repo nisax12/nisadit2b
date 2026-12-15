@@ -83,3 +83,62 @@ footer {
  padding: 15px;
  margin-top: 40px;
 }
+
+
+/* 8. FORM STYLING (CONTACT PAGE) */
+
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e8b4c8;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ec4899;
+    box-shadow: 0 0 4px rgba(236, 72, 153, 0.4);
+}
+
+.btn-submit,
+.btn-reset {
+    margin-top: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: #ec4899;
+    color: white;
+    margin-right: 8px;
+}
+
+.btn-reset {
+    background-color: #64748b;
+    color: white;
+}
