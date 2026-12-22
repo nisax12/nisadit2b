@@ -44,9 +44,10 @@ contactForm.addEventListener("submit", function(event) {
 
     // Success: Show confirmation message and clear the form
     messageBox.textContent = `Thank you, ${fullname}! Your "${purposeText}" message has been received.`;
-    messageBox.className = "msg-success";
 
-    contactForm.reset();
+messageBox.className = "msg-success";
+
+contactForm.reset();
 });
 
 // 3. Clear feedback message when clicking "Clear Form"
